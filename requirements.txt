@@ -1,0 +1,9 @@
+flask
+flask-login
+flask-sqlalchemy
+werkzeug
+groq
+python-dotenv
+gunicorn
+psycopg2-binary
+flask-mail
